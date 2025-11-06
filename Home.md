@@ -1,13 +1,15 @@
-# Welcome to the PacksIndex!
+# Welcome to the Packs Index!
 
 
 ### Description:
-- PacksIndex is a comprehensive wiki covering all aspects of Minecraft resource packs. It provides detailed explanations, examples, and guidance for both beginners and experienced pack creators.
+The Packs Index is a comprehensive wiki covering all aspects of Minecraft resource packs. It provides detailed explanations, examples, and guidance for both beginners and experienced pack creators.
 
-Credits:
-All contributors, designers, and source references are acknowledged in the Credits section at the end.
-
-
-
-
+### Page Links:
 [Custom Model Data](https://github.com/Nycto9648/ResourcePacksInfo/wiki/Custom-Model-Data)
+
+### Credits:
+[Nycto](https://buymeacoffee.com/nyctottv)
+
+
+
+
