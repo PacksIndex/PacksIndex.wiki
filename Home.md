@@ -8,7 +8,7 @@ The Packs Index is a comprehensive wiki covering all aspects of Minecraft resour
 [Custom Model Data](https://github.com/Nycto9648/ResourcePacksInfo/wiki/Custom-Model-Data)
 
 ### Credits:
-[Nycto](https://buymeacoffee.com/nyctottv)
+[Nycto](url) - [Buy me a coffee!](https://buymeacoffee.com/nyctottv)
 
 
 
