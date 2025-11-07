@@ -28,5 +28,5 @@ Nycto - [Buy me a coffee!](https://buymeacoffee.com/nyctottv)
 
 
 > Refrenced Sources
-&nbsp;
-[The Minecraft Wiki](https://share.google/lypvyRk4z6vQOHfl8)
+>
+> [The Minecraft Wiki](https://share.google/lypvyRk4z6vQOHfl8)
