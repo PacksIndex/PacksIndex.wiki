@@ -27,5 +27,5 @@ Nycto - [Buy me a coffee!](https://buymeacoffee.com/nyctottv)
 
 
 
-### Refrenced Sources:
+### Sources:
 [The Minecraft Wiki](https://share.google/lypvyRk4z6vQOHfl8)
