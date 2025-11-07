@@ -6,7 +6,7 @@ The Packs Index is a comprehensive wiki covering all aspects of Minecraft resour
 
 ### Page Links:
 + [Block States](https://github.com/Nycto9648/PacksIndex/wiki/Block-States)
-+ [Custom Entity Models (CEM)](https://github.com/Nycto9648/PacksIndex/wiki/Custom-Entity-Features)
++ [Custom Entity Models (CEM)](https://github.com/Nycto9648/PacksIndex/wiki/Custom-Entity-Models)
 + [Custom Model Data](https://github.com/Nycto9648/ResourcePacksInfo/wiki/Custom-Model-Data)
 + [Entity Model Features (EMF)](url)
 + [Entity Texture Features (ETF)](url)
