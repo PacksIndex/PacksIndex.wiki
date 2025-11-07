@@ -15,12 +15,11 @@ The Packs Index is a comprehensive wiki covering all aspects of Minecraft resour
 + [Language](https://github.com/Nycto9648/PacksIndex/wiki/Language)
 + [Parents](https://github.com/Nycto9648/PacksIndex/wiki/Parents)
 + [Particles](https://github.com/Nycto9648/PacksIndex/wiki/Particles)
-+ [Shaders, Optifine, and MCPatcher](url)
-+ [Sounds](url)
-+ [Texture Overlays](url)
-+ [Version Overlays](url)
-+ [Troubleshooting & FAQ](url)
-
++ [Shaders, Optifine, and MCPatcher](https://github.com/Nycto9648/PacksIndex/wiki/Shaders,-Optifine,-and-MCPatcher)
++ [Sounds](https://github.com/Nycto9648/PacksIndex/wiki/Sounds)
++ [Texture Overlays](https://github.com/Nycto9648/PacksIndex/wiki/Overlays)
++ [Version Overlays](https://github.com/Nycto9648/PacksIndex/wiki/Version-Overlays)
++ [Troubleshooting & FAQ](https://github.com/Nycto9648/PacksIndex/wiki/Troubleshooting-&-FAQ)
 ### Credits:
 Nycto - [Buy me a coffee!](https://buymeacoffee.com/nyctottv)
 
