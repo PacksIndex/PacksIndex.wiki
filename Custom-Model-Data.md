@@ -7,4 +7,4 @@ Custom Model Data is a tag on items that allows them to use different models or 
 + [1.21.3-1.20.5](https://github.com/Nycto9648/PacksIndex/wiki/1.21.3‐1.20.5)
 + [1.20.4-1.14](https://github.com/Nycto9648/PacksIndex/wiki/1.20.4‐1.14)
 
-> Note: Version 1.13.2 and below did not support Custom Model Data. 
+##### Note: Version 1.13.2 and below did not have support Custom Model Data. 
