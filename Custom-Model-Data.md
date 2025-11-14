@@ -8,7 +8,7 @@ Custom Model Data is a tag on items that allows them to use different models or 
 + [1.20.4-1.14](https://github.com/Nycto9648/PacksIndex/wiki/1.20.4‐1.14)
 
 # JSON & Command Formatting
-+ [1.21.8+](url)
++ [1.21.8+](https://github.com/Nycto9648/PacksIndex/wiki/1.21.8-Formatting)
 + [1.21.3-1.20.5](url)
 + [1.20.4-1.14](url)
 
