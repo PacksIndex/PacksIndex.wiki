@@ -12,5 +12,5 @@ Custom Model Data is a tag on items that allows them to use different models or 
 + [1.21.3-1.20.5](url)
 + [1.20.4-1.14](url)
 
-> Note: Version 1.13.2 and below did not have support Custom Model Data. 
+> Note: Version 1.13.2 and below do not have support Custom Model Data. 
 
