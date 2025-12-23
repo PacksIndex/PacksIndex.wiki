@@ -1,147 +1,188 @@
-pack.mcmeta — Complete Technical Overview (1.6 → 1.21.10+)
+pack.mcmeta — Formal Specification and Historical Reference
+Overview
 
-The pack.mcmeta file is the mandatory metadata root for all resource packs and data packs in Minecraft.
-If this file is missing, malformed, or incompatible, the pack will not load, regardless of how correct the rest of the files are.
+pack.mcmeta is the root metadata definition file for all Minecraft resource packs and data packs.
+It functions as the entry point, compatibility gate, and version router for the entire pack.
 
-Purpose of pack.mcmeta
+Minecraft evaluates pack.mcmeta before any assets, data, models, textures, or language files are read.
+If this file is missing, invalid, or incompatible, the pack is rejected outright.
 
-Declares a folder as a valid Minecraft pack
+Historical Context
 
-Defines version compatibility
+The pack.mcmeta file was introduced alongside the resource pack system in Minecraft 1.6 as a replacement for the older texture pack format. Its purpose was to:
 
-Controls pack description formatting
+Provide forward-compatibility signaling
 
-Enables language definitions
+Prevent silent corruption across versions
 
-Enables multi-version overlays
+Enable controlled evolution of asset schemas
 
-Acts as the pack schema version gate
+Over time, pack.mcmeta evolved from a simple version marker into a multi-version dispatch system supporting overlays, localization, and structured text.
 
-Minecraft reads pack.mcmeta before loading any assets.
+Mandatory File Characteristics
 
-File Rules (Non-Negotiable)
+The following rules are absolute:
 
 File name must be exactly pack.mcmeta
 
-Must be located in the root of the pack
+Must exist in the root directory of the pack
 
 Must be valid JSON
 
 Must be encoded in UTF-8
 
-Must contain a pack object
+Must contain a top-level pack object
 
-Must contain pack.pack_format
+Must define pack.pack_format
 
-One error means the pack is ignored or disabled.
+Violation of any rule causes the pack to be ignored or disabled.
 
-Basic Structure
-{
-  "pack": {
-    "pack_format": 15,
-    "description": "My Resource Pack"
-  }
-}
+Load Order and Validation
 
+Minecraft processes packs in this order:
 
-This is the minimum valid file.
+Detect pack directory
 
-Root-Level Objects
+Parse pack.mcmeta
+
+Validate JSON structure
+
+Validate pack_format
+
+Resolve overlays
+
+Load assets and data
+
+Failure at steps 2–4 aborts loading entirely.
+
+Top-Level JSON Structure
+
+Valid root-level objects include:
 
 pack
-Required. Core metadata.
+Required. Core metadata and compatibility.
 
 language
-Optional. Custom language definitions.
+Optional. Declares available language files.
 
 overlays
-Optional. Multi-version asset routing.
+Optional. Enables multi-version asset routing.
+
+No other root keys are recognized.
 
 The pack Object
 
-This object is mandatory.
+The pack object is mandatory and defines the pack’s identity and compatibility.
 
-Fields
+Structure
+```json
+"pack": {
+  "pack_format": 26,
+  "description": "Example Pack"
+}```
+
+Required Fields
 
 pack_format
-Required. Compatibility schema version.
-
-description
-Required. Displayed in the resource pack menu.
-
-pack_format
-
-pack_format determines which Minecraft versions can load the pack.
-
-Too low: loads with a warning
-
-Too high: pack is disabled
-
-Exact match: no warning
-
-pack_format does not equal the Minecraft version number.
-
-Resource Pack pack_format Timeline
-
-Minecraft 1.6 – 1.8: 1
-
-Minecraft 1.9 – 1.10: 2
-
-Minecraft 1.11 – 1.12: 3
-
-Minecraft 1.13 – 1.14: 4
-
-Minecraft 1.15 – 1.16.1: 5
-
-Minecraft 1.16.2 – 1.16.5: 6
-
-Minecraft 1.17 – 1.17.1: 7
-
-Minecraft 1.18 – 1.18.2: 8
-
-Minecraft 1.19 – 1.19.2: 9
-
-Minecraft 1.19.3: 12
-
-Minecraft 1.19.4: 13
-
-Minecraft 1.20 – 1.20.1: 15
-
-Minecraft 1.20.2: 18
-
-Minecraft 1.20.3 – 1.20.4: 22
-
-Minecraft 1.21 – 1.21.10: 26+ (subject to change)
-
-Mojang may increment this without major visual changes.
 
 description
 
-Displayed in the Resource Pack UI.
+pack_format — Compatibility Schema
 
-Supported formats:
+pack_format is an integer representing the internal asset schema version, not the game version.
 
-Plain strings
+It controls:
 
-Formatting codes (section symbol formatting)
+Whether the pack loads
 
-JSON text components
+Whether warnings are shown
 
-Plain Text Example
+Which asset rules apply
+
+Whether overlays activate
+
+Behavior Rules
+
+Lower than expected
+Pack loads with a warning
+
+Higher than expected
+Pack is disabled
+
+Exact match
+Pack loads normally
+
+Resource Pack pack_format Reference
+
+This table applies to resource packs only.
+
+1.6 – 1.8: 1
+
+1.9 – 1.10: 2
+
+1.11 – 1.12: 3
+
+1.13 – 1.14: 4
+
+1.15 – 1.16.1: 5
+
+1.16.2 – 1.16.5: 6
+
+1.17 – 1.17.1: 7
+
+1.18 – 1.18.2: 8
+
+1.19 – 1.19.2: 9
+
+1.19.3: 12
+
+1.19.4: 13
+
+1.20 – 1.20.1: 15
+
+1.20.2: 18
+
+1.20.3 – 1.20.4: 22
+
+1.21 – 1.21.10+: 26 or higher
+
+These values are subject to change without notice.
+
+description — Pack Display Metadata
+
+The description field controls how the pack appears in the Resource Pack menu.
+
+Supported Formats
+
+Plain string
+
+Formatting-code string
+
+JSON text component array
+
+Plain String Example
 "description": "Void Casino Resource Pack"
 
 JSON Text Component Example
 "description": [
   { "text": "Void Casino\n", "color": "dark_purple", "bold": true },
-  { "text": "Forged in shadow.", "italic": true }
+  { "text": "Forged in shadow, honored in stone.", "italic": true }
 ]
 
 
-JSON descriptions allow colors, line breaks, formatting, and hover events.
+JSON descriptions support:
 
-The language Object (1.13+)
+Colors
 
-Defines custom language entries.
+Line breaks
+
+Bold and italic formatting
+
+Events such as hover and click
+
+The language Object
+
+Introduced in 1.13, the language object declares language definitions bundled with the pack.
 
 Structure
 "language": {
@@ -155,15 +196,18 @@ Structure
 Fields
 
 name
-Required. Language display name.
+Required. Display name in the language menu.
 
 region
-Optional. Region label.
+Optional. Region descriptor.
 
 bidirectional
-Optional. Enables right-to-left rendering.
+Optional. Enables right-to-left text rendering.
 
-Language File Location
+Language File Resolution
+
+Language definitions correspond to files located at:
+
 assets/<namespace>/lang/<language_code>.json
 
 
@@ -171,19 +215,17 @@ Example:
 
 assets/minecraft/lang/en_us.json
 
-The overlays Object (1.20+)
 
-Allows multiple pack_format values in a single pack.
+Declared languages without corresponding files are ignored.
 
-Used to:
+The overlays Object
 
-Support multiple Minecraft versions
+Introduced in Minecraft 1.20, overlays allow a single pack to support multiple pack_format values.
 
-Avoid duplicated packs
-
-Version-gate breaking changes
+This system exists to prevent duplication and enable clean version separation.
 
 Overlay Structure
+```json
 "overlays": {
   "entries": [
     {
@@ -191,98 +233,117 @@ Overlay Structure
       "directory": "overlays/1_20"
     },
     {
-      "formats": [18, 22],
-      "directory": "overlays/1_20_2_plus"
+      "formats": [18, 22, 26],
+      "directory": "overlays/modern"
     }
   ]
 }
+```
+Fields
 
-How Overlays Work
+formats
+List of pack_format values this overlay applies to.
 
-Minecraft checks the current pack_format
+directory
+Folder containing override assets.
 
-If it matches an entry in formats
+Overlay Resolution Rules
 
-Assets are loaded from the specified directory
+The base pack always loads first
+
+Matching overlays load afterward
 
 Overlay assets override base assets
 
-Overlay folders mirror the normal pack structure.
+Multiple overlays may apply if formats overlap
 
-Overlay Folder Example
+Overlays do not replace pack.mcmeta
+
+Overlay Directory Layout
+
+Overlay folders mirror standard pack structure.
+
+Example:
+
 overlays/
-  1_20/
+  modern/
     assets/
       minecraft/
 
-Data Packs and pack.mcmeta
+pack.mcmeta in Data Packs
 
-Data packs also require pack.mcmeta.
+Data packs also require pack.mcmeta, but use different pack_format values.
 
-Data Pack Example
+Example Data Pack Definition
+```json
 {
   "pack": {
     "pack_format": 26,
     "description": "Void Casino Datapack"
   }
 }
+```
 
+Resource pack and data pack pack_format values are not interchangeable.
 
-Data pack pack_format values are separate from resource packs and are versioned independently.
+Error Conditions and Failure Modes
 
-Common Failure Causes
+Common reasons packs fail to load:
+
+Invalid JSON syntax
 
 Trailing commas
 
 Smart quotes
 
-Incorrect file encoding
+Incorrect encoding
 
 Incorrect pack_format
 
-File named pack.mcmeta.txt
+File named incorrectly
 
-pack.mcmeta not in the root directory
+pack.mcmeta placed in subdirectory
 
-Invalid JSON arrays or objects
+Unsupported root keys
 
-Minecraft may silently reject the pack.
+Minecraft may fail silently or display a generic error.
 
-Advanced Usage
+Advanced and Professional Use Cases
 
-Version-gated textures
+Multi-version resource packs
 
-Multi-version model systems
+Server-side enforced language packs
 
-Language injection for servers
+Modular branding packs
 
-Modular packs for mod loaders
+Long-term pack maintenance
 
-Dynamic branding via JSON descriptions
+Cross-version model compatibility
+
+Overlay-driven schema migrations
 
 Best Practices
+
+Treat pack.mcmeta as infrastructure
 
 Use overlays instead of duplicate packs
 
 Match pack_format exactly when possible
 
-Use JSON descriptions for flexibility
-
 Validate JSON before testing
 
-Treat pack.mcmeta as infrastructure, not decoration
+Document pack_format changes internally
 
 Summary
 
 pack.mcmeta is:
 
-The entry point
+The validation gate
 
-The compatibility gate
+The compatibility contract
 
 The version router
 
-The reason your pack loads
+The root authority
 
-Everything else is optional.
-This file is not.
+If this file is wrong, nothing else matters.
