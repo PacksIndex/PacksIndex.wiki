@@ -79,7 +79,8 @@ Structure
 "pack": {
   "pack_format": 26,
   "description": "Example Pack"
-}```
+}
+```
 
 Required Fields
 
