@@ -1,5 +1,4 @@
-pack.mcmeta — Formal Specification and Historical Reference
-Overview
+`pack.mcmeta` 
 
 pack.mcmeta is the root metadata definition file for all Minecraft resource packs and data packs.
 It functions as the entry point, compatibility gate, and version router for the entire pack.
@@ -7,7 +6,7 @@ It functions as the entry point, compatibility gate, and version router for the 
 Minecraft evaluates pack.mcmeta before any assets, data, models, textures, or language files are read.
 If this file is missing, invalid, or incompatible, the pack is rejected outright.
 
-Historical Context
+# Historical Context #
 
 The pack.mcmeta file was introduced alongside the resource pack system in Minecraft 1.6 as a replacement for the older texture pack format. Its purpose was to:
 
@@ -19,7 +18,7 @@ Enable controlled evolution of asset schemas
 
 Over time, pack.mcmeta evolved from a simple version marker into a multi-version dispatch system supporting overlays, localization, and structured text.
 
-Mandatory File Characteristics
+# Mandatory File Characteristics #
 
 The following rules are absolute:
 
