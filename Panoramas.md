@@ -48,16 +48,14 @@ Any deviation from these requirements may result in improper scaling, visual dis
 
 
 
-1. Create a Dedicated Minecraft Instance
+## 1. Create a Dedicated Minecraft Instance
 
-Create a new Minecraft instance and set the game resolution to 1024 × 1024.
+Create a new Minecraft instance and set the game resolution to `1024 × 1024`. A square resolution is required, however other resolutions like `1440 x 1440` do work. `1024 x 1024` is always recommended to avoid any conflictions.
 <img width="518" height="537" alt="image" src="https://github.com/user-attachments/assets/29555e3c-6eec-4db8-9ffd-102a1ea05de0" />
 
-The Minecraft version does not matter, but it is recommended to use the same version as the world you are capturing.
+> Note: The Minecraft version does not matter, but it is recommended to use the same version as the world you are capturing.
 
-A square resolution is required to ensure proper panorama alignment.
-
-2. Prepare the World
+## 2. Prepare the World
 
 Open the world you want to use for the panorama.
 
@@ -69,7 +67,7 @@ Enable cheats to simplify positioning and camera control.
 
 Move to the exact location you want to appear at the center of the panorama.
 
-3. Locate the Screenshot Folder
+## 3. Locate the Screenshot Folder
 
 Before taking any screenshots:
 
@@ -83,34 +81,26 @@ Open the screenshots folder
 
 Keep this folder open. All screenshots will appear here immediately after capture.
 
-4. Freeze the Environment
+## 4. Freeze the Environment
 
-To prevent lighting or movement inconsistencies, run the following commands:
+To prevent any movement inconsistencies, run the following commands:
 
 /tick freeze
 (Recommended for newer versions)
 
 OR, for older versions:
 
-/gamerule doDaylightCycle false
+`/gamerule doDaylightCycle false`
 
-/gamerule doWeatherCycle false
+`/gamerule doWeatherCycle false` 
 
-Additionally:
+Additionally in older versions remove or disable nearby mobs to prevent movement in the images.
 
-Remove or disable nearby mobs to prevent movement in the images.
+## 5. Configure Camera Settings
 
-5. Configure Camera Settings
+Before taking screenshots, open Settings and set the Field of View (FOV) to exactly 90. This is critical for proper panorama projection.
 
-Before taking screenshots:
-
-Open Settings
-
-Set Field of View (FOV) to exactly 90
-
-This is critical for proper panorama projection.
-
-6. Capture the Side Images
+## 6. Capture the Side Images
 
 Stand on the exact block where the panorama should originate.
 Do not move from this position at any point.
