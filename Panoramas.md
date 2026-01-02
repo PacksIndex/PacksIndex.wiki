@@ -13,13 +13,15 @@ Each image represents a different viewing direction and must be exactly 1024 × 
 
 A panorama consists of six images, each corresponding to one face of a cube:
 
-File Name | Direction
-panorama_0.png | North
-panorama_1.png | East
-panorama_2.png | South
-panorama_3.png | West
-panorama_4.png | Up
-panorama_5.png | Down
+| File Name        | Direction |
+|------------------|-----------|
+| panorama_0.png   | North     |
+| panorama_1.png   | East      |
+| panorama_2.png   | South     |
+| panorama_3.png   | West      |
+| panorama_4.png   | Up        |
+| panorama_5.png   | Down      |
+
 
 The images do not need to match real-world compass directions. What matters is that each image is rotated exactly 90° relative to the previous one.
 
