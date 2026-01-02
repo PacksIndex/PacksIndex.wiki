@@ -23,9 +23,12 @@ A panorama consists of six images, each corresponding to one face of a cube:
 | panorama_5.png   | Down      |
 
 
-The images do not need to match real-world compass directions. What matters is that each image is rotated exactly 90° relative to the previous one.
+> Note: The images do not need to match real-world compass directions. What matters is that each image is rotated exactly 90° relative to the previous one.
+<br>
+<br>
+<br>
 
-🧭 Rotation & Alignment Rules
+# Rotation & Alignment Rules
 
 Side images (panorama_0 through panorama_3) must each be rotated exactly 90 degrees from the last.
 
