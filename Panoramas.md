@@ -46,7 +46,7 @@ Any deviation from these requirements may result in improper scaling, visual dis
 <br>
 <br>
 
-
+# How To Guide
 
 ## 1. Create a Dedicated Minecraft Instance
 
