@@ -46,14 +46,160 @@ Any deviation from these requirements may result in improper scaling, visual dis
 <br>
 <br>
 
-# Visual Reference
 
-A correctly assembled panorama layout forms a seamless 360° background, with each image connecting cleanly to the next and maintaining consistent orientation across all faces.
 
-# Best Practices
+1. Create a Dedicated Minecraft Instance
 
-* Capture all images from the same camera position
-* Disable camera tilt when capturing side images
-* Use consistent lighting and exposure
-* Verify rotations before exporting final files
+Create a new Minecraft instance and set the game resolution to 1024 × 1024.
+<img width="518" height="537" alt="image" src="https://github.com/user-attachments/assets/29555e3c-6eec-4db8-9ffd-102a1ea05de0" />
 
+The Minecraft version does not matter, but it is recommended to use the same version as the world you are capturing.
+
+A square resolution is required to ensure proper panorama alignment.
+
+2. Prepare the World
+
+Open the world you want to use for the panorama.
+
+Recommended setup:
+
+Make a copy of the world.
+
+Enable cheats to simplify positioning and camera control.
+
+Move to the exact location you want to appear at the center of the panorama.
+
+3. Locate the Screenshot Folder
+
+Before taking any screenshots:
+
+Press Win + R
+
+Type %appdata%
+
+Open the .minecraft folder
+
+Open the screenshots folder
+
+Keep this folder open. All screenshots will appear here immediately after capture.
+
+4. Freeze the Environment
+
+To prevent lighting or movement inconsistencies, run the following commands:
+
+/tick freeze
+(Recommended for newer versions)
+
+OR, for older versions:
+
+/gamerule doDaylightCycle false
+
+/gamerule doWeatherCycle false
+
+Additionally:
+
+Remove or disable nearby mobs to prevent movement in the images.
+
+5. Configure Camera Settings
+
+Before taking screenshots:
+
+Open Settings
+
+Set Field of View (FOV) to exactly 90
+
+This is critical for proper panorama projection.
+
+6. Capture the Side Images
+
+Stand on the exact block where the panorama should originate.
+Do not move from this position at any point.
+
+North (panorama_0)
+
+Run:
+/tp @s ~ ~ ~ 0 0
+
+Take a screenshot using F2. You will see this in chat
+<img width="735" height="31" alt="image" src="https://github.com/user-attachments/assets/3d8dd7f6-0e19-4055-b133-0b01897e92b1" />
+Rename the image to:
+panorama_0.png
+
+East (panorama_1)
+
+Run:
+/tp @s ~ ~ ~ 90 0
+
+Take a screenshot.
+Rename it:
+panorama_1.png
+
+South (panorama_2)
+
+Run:
+/tp @s ~ ~ ~ 180 0
+
+Take a screenshot.
+Rename it:
+panorama_2.png
+
+West (panorama_3)
+
+Run:
+/tp @s ~ ~ ~ 270 0
+
+Take a screenshot.
+Rename it:
+panorama_3.png
+
+7. Capture the Vertical Images
+
+These images must match the rotation of panorama_0.
+
+Up (panorama_4)
+
+Run:
+/tp @s ~ ~ ~ 0 -90
+
+Take a screenshot.
+Rename it:
+panorama_4.png
+
+Down (panorama_5)
+
+Run:
+/tp @s ~ ~ ~ 0 90
+
+Take a screenshot.
+Rename it:
+panorama_5.png
+
+8. Add Images to the Resource Pack
+
+You may:
+
+Download a panorama template from the provided link, or
+
+Navigate manually to:
+
+assets/minecraft/textures/gui/title/background
+
+Paste all six panorama images into this folder.
+
+9. Verify In-Game
+
+Apply the resource pack in Minecraft.
+
+Confirm the panorama rotates smoothly with no seams or distortion.
+
+Common Mistakes
+
+Using an incorrect resolution (must be 1024 × 1024)
+
+Moving between screenshots
+
+Incorrect FOV value
+
+Misaligned up or down images
+
+Incorrect file names
