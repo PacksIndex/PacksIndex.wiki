@@ -1,4 +1,4 @@
-panoramas are the background in the title screen like shown here:
+panoramas are the background image in the title screen that rotates.
 
 <img width="1914" height="1004" alt="image" src="https://github.com/user-attachments/assets/b8f1af9e-d665-48c9-b167-21f7d5a3d488" />
 
@@ -21,3 +21,5 @@ this is the image that faces up
 
 panorama_5
 this is the image that faces down
+
+They do not necessarily have to face north south east or west, they just need to be exactly 90 degrees offset from the last photo, however the up and down photos must match the rotation of your first "north" photo.  
