@@ -1,10 +1,14 @@
-🌄 Title Screen Panoramas
+# 🌄 Title Screen Panoramas
 
 Panoramas are the rotating background images displayed on the Minecraft title screen. They are made up of six square images arranged as the faces of a cube surrounding the camera.
 
 Each image represents a different viewing direction and must be exactly 1024 × 1024 pixels. Any other resolution will not load correctly.
 
-📁 Panorama Structure
+---
+<br>
+<br>
+<br>
+Panorama Structure
 
 A panorama consists of six images, each corresponding to one face of a cube:
 
