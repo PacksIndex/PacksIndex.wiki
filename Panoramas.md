@@ -8,7 +8,8 @@ Each image represents a different viewing direction and must be exactly 1024 × 
 <br>
 <br>
 <br>
-Panorama Structure
+
+# Panorama Structure
 
 A panorama consists of six images, each corresponding to one face of a cube:
 
