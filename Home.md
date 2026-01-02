@@ -12,7 +12,7 @@ The Packs Index is a comprehensive wiki covering all aspects of Minecraft resour
 + [🔴 Entity Model Features (EMF)](https://github.com/Nycto9648/PacksIndex/wiki/Entity-Model-Features)
 + [🔴 Entity Texture Features (ETF)](https://github.com/Nycto9648/PacksIndex/wiki/Entity-Texture-Features)
 + [🔴 Fonts & Unicodes](https://github.com/Nycto9648/PacksIndex/wiki/Fonts-&-Unicodes)
-+ [🔴 GUIs](https://github.com/Nycto9648/PacksIndex/wiki/GUIs)
++ [🟡 GUIs](https://github.com/Nycto9648/PacksIndex/wiki/GUIs)
 + [🔴 Language](https://github.com/Nycto9648/PacksIndex/wiki/Language)
 + [🔴 Parents](https://github.com/Nycto9648/PacksIndex/wiki/Parents)
 + [🔴 Particles](https://github.com/Nycto9648/PacksIndex/wiki/Particles)
