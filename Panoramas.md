@@ -31,8 +31,10 @@ Side images (panorama_0 through panorama_3) must each be rotated exactly 90 degr
 The up (panorama_4) and down (panorama_5) images must match the rotation of panorama_0.
 
 Incorrect rotation will cause visible seams or distorted motion when the panorama rotates in-game.
+<br>
+<br>
 
-🖼️ Resolution Requirements
+# Resolution Requirements
 
 Required resolution: 1024 × 1024
 
@@ -40,36 +42,18 @@ Aspect ratio: 1:1
 
 File format: .png
 
-Any deviation from these requirements may result in:
+Any deviation from these requirements may result in improper scaling, visual distortion, the panorama failing to load, or in most cases the entire resource pack refusing to load.
+<br>
+<br>
 
-Improper scaling
-
-Visual distortion
-
-The panorama failing to load
-
-📌 Visual Reference
+# Visual Reference
 
 A correctly assembled panorama layout forms a seamless 360° background, with each image connecting cleanly to the next and maintaining consistent orientation across all faces.
 
-✅ Best Practices
+# Best Practices
 
-Capture all images from the same camera position
+* Capture all images from the same camera position
+* Disable camera tilt when capturing side images
+* Use consistent lighting and exposure
+* Verify rotations before exporting final files
 
-Disable camera tilt when capturing side images
-
-Use consistent lighting and exposure
-
-Verify rotations before exporting final files
-
-Always test the panorama in-game before release
-
-❗ Common Mistakes
-
-Using non-square images
-
-Incorrect image rotation
-
-Mismatched top and bottom orientation
-
-Using resolutions other than 1024 × 1024
