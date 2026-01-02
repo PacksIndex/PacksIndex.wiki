@@ -5,9 +5,6 @@ Panoramas are the rotating background images displayed on the Minecraft title sc
 Each image represents a different viewing direction and must be exactly 1024 × 1024 pixels. Any other resolution will not load correctly.
 
 ---
-<br>
-<br>
-<br>
 
 # Panorama Structure
 
