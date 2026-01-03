@@ -51,6 +51,7 @@ Any alteration from these requirements may result in improper scaling, visual di
 ## 1. Create a Dedicated Minecraft Instance
 
 Create a new Minecraft instance and set the game resolution to `1024 × 1024`. A square resolution is required, however other resolutions like `1440 x 1440` do work. `1024 x 1024` is always recommended to avoid any conflictions.
+
 <img width="518" height="537" alt="image" src="https://github.com/user-attachments/assets/29555e3c-6eec-4db8-9ffd-102a1ea05de0" />
 
 > Note: The Minecraft version does not matter, but it is recommended to use the same version as the world you are capturing.
@@ -86,14 +87,14 @@ Before taking any screenshots:
   → Library will appear in the menu
 * Click Library
 * Navigate to `Application Support/minecraft/screenshots`
-* Keep this folder open All screenshots will appear here immediately after capture. 
+* Keep this folder open. All screenshots will appear here immediately after capture. 
 <br>
 
 ## 4. Freeze the Environment
 
 To prevent any movement inconsistencies, run the following command:
 
-/tick freeze
+`/tick freeze`
 (Recommended for newer versions)
 
 OR, for **older versions:**
