@@ -54,6 +54,7 @@ Create a new Minecraft instance and set the game resolution to `1024 × 1024`. A
 <img width="518" height="537" alt="image" src="https://github.com/user-attachments/assets/29555e3c-6eec-4db8-9ffd-102a1ea05de0" />
 
 > Note: The Minecraft version does not matter, but it is recommended to use the same version as the world you are capturing.
+<br>
 
 ## 2. Prepare the World
 
@@ -63,6 +64,7 @@ Recommended setup:
 * Make a copy of the world.
 * Enable cheats to simplify positioning and camera control.
 * Move to the exact location you want to appear at the center of the panorama.
+<br>
 
 ## 3. Locate the Screenshot Folder
 
@@ -85,6 +87,7 @@ Before taking any screenshots:
 * Click Library
 * Navigate to `Application Support/minecraft/screenshots`
 * Keep this folder open All screenshots will appear here immediately after capture. 
+<br>
 
 ## 4. Freeze the Environment
 
@@ -100,10 +103,12 @@ OR, for **older versions:**
 `/gamerule doWeatherCycle false` 
 
 Additionally in older versions remove or disable nearby mobs to prevent movement in the images.
+<br>
 
 ## 5. Configure Camera Settings
 
 Before taking screenshots, open Settings and set the Field of View (FOV) to exactly 90. This is critical for proper panorama projection.
+<br>
 
 ## 6. Capture the Side Images
 
@@ -146,6 +151,7 @@ Run:
 Take a screenshot.
 Rename it:
 panorama_3
+<br>
 
 #### 7. Capture the Vertical Images
 
@@ -168,6 +174,7 @@ Run:
 Take a screenshot.
 Rename it:
 panorama_5
+<br>
 
 ### 8. Add Images to the Resource Pack
 
@@ -176,6 +183,7 @@ You may:
 Download a panorama template from the [here](url), or navigate to `assets/minecraft/textures/gui/title/background` in your own resource pack.
 
 Paste all six panorama images into the folder located at `assets/minecraft/textures/gui/title/background`.
+<br>
 
 ### 9. Verify In-Game
 
