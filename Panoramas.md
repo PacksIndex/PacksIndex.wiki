@@ -115,7 +115,7 @@ Before taking screenshots, open Settings and set the Field of View (FOV) to exac
 Stand on the exact block where the panorama should originate.
 Do not move from this position at any point.
 
-#### North (panorama_0)
+### North (panorama_0)
 
 Run:
 `/tp @s ~ ~ ~ 0 0`
@@ -125,7 +125,7 @@ Take a screenshot using F2. You will see this in chat
 Rename the image to:
 panorama_0
 
-#### East (panorama_1)
+### East (panorama_1)
 
 Run:
 `/tp @s ~ ~ ~ 90 0`
@@ -134,7 +134,7 @@ Take a screenshot.
 Rename it:
 panorama_1
 
-#### South (panorama_2)
+### South (panorama_2)
 
 Run:
 `/tp @s ~ ~ ~ 180 0`
@@ -143,7 +143,7 @@ Take a screenshot.
 Rename it:
 panorama_2
 
-#### West (panorama_3)
+### West (panorama_3)
 
 Run:
 `/tp @s ~ ~ ~ 270 0`
@@ -153,11 +153,11 @@ Rename it:
 panorama_3
 <br>
 
-#### 7. Capture the Vertical Images
+## 7. Capture the Vertical Images
 
 These images must match the rotation of panorama_0.
 
-#### Up (panorama_4)
+### Up (panorama_4)
 
 Run:
 `/tp @s ~ ~ ~ 0 -90`
@@ -166,7 +166,7 @@ Take a screenshot.
 Rename it:
 panorama_4
 
-#### Down (panorama_5)
+### Down (panorama_5)
 
 Run:
 `/tp @s ~ ~ ~ 0 90`
@@ -176,7 +176,7 @@ Rename it:
 panorama_5
 <br>
 
-### 8. Add Images to the Resource Pack
+## 8. Add Images to the Resource Pack
 
 You may:
 
@@ -185,7 +185,7 @@ Download a panorama template from the [here](https://github.com/Nycto9648/PackEx
 Paste all six panorama images into the folder located at `assets/minecraft/textures/gui/title/background`.
 <br>
 
-### 9. Verify In-Game
+## 9. Verify In-Game
 
 Apply the resource pack in Minecraft.
 
