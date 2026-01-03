@@ -51,6 +51,7 @@ Any alteration from these requirements may result in improper scaling, visual di
 ## 1. Create a Dedicated Minecraft Instance
 
 Create a new Minecraft instance and set the game resolution to `1024 × 1024`. A square resolution is required, however other resolutions like `1440 x 1440` do work. `1024 x 1024` is always recommended to avoid any conflictions.
+<br>
 
 <img width="518" height="537" alt="image" src="https://github.com/user-attachments/assets/29555e3c-6eec-4db8-9ffd-102a1ea05de0" />
 
