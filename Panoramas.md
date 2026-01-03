@@ -42,7 +42,7 @@ Aspect ratio: 1:1
 
 File format: .png
 
-Any deviation from these requirements may result in improper scaling, visual distortion, the panorama failing to load, or in most cases the entire resource pack refusing to load.
+Any alteration from these requirements may result in improper scaling, visual distortion, the panorama failing to load, or in most cases the entire resource pack refusing to load.
 <br>
 <br>
 
@@ -60,35 +60,30 @@ Create a new Minecraft instance and set the game resolution to `1024 × 1024`. A
 Open the world you want to use for the panorama.
 
 Recommended setup:
-
-Make a copy of the world.
-
-Enable cheats to simplify positioning and camera control.
-
-Move to the exact location you want to appear at the center of the panorama.
+* Make a copy of the world.
+* Enable cheats to simplify positioning and camera control.
+* Move to the exact location you want to appear at the center of the panorama.
 
 ## 3. Locate the Screenshot Folder
 
 Before taking any screenshots:
 
-Press Win + R
+### WINDOWS
 
-Type %appdata%
-
-Open the .minecraft folder
-
-Open the screenshots folder
-
-Keep this folder open. All screenshots will appear here immediately after capture.
+* Press Win + R
+* Type %appdata%
+* Open the .minecraft folder
+* Open the screenshots folder
+* Keep this folder open. All screenshots will appear here immediately after capture.
 
 ## 4. Freeze the Environment
 
-To prevent any movement inconsistencies, run the following commands:
+To prevent any movement inconsistencies, run the following command:
 
 /tick freeze
 (Recommended for newer versions)
 
-OR, for older versions:
+OR, for **older versions:**
 
 `/gamerule doDaylightCycle false`
 
@@ -105,78 +100,74 @@ Before taking screenshots, open Settings and set the Field of View (FOV) to exac
 Stand on the exact block where the panorama should originate.
 Do not move from this position at any point.
 
-North (panorama_0)
+#### North (panorama_0)
 
 Run:
-/tp @s ~ ~ ~ 0 0
+`/tp @s ~ ~ ~ 0 0`
 
 Take a screenshot using F2. You will see this in chat
 <img width="735" height="31" alt="image" src="https://github.com/user-attachments/assets/3d8dd7f6-0e19-4055-b133-0b01897e92b1" />
 Rename the image to:
-panorama_0.png
+panorama_0
 
-East (panorama_1)
+#### East (panorama_1)
 
 Run:
-/tp @s ~ ~ ~ 90 0
+`/tp @s ~ ~ ~ 90 0`
 
 Take a screenshot.
 Rename it:
-panorama_1.png
+panorama_1
 
-South (panorama_2)
+#### South (panorama_2)
 
 Run:
-/tp @s ~ ~ ~ 180 0
+`/tp @s ~ ~ ~ 180 0`
 
 Take a screenshot.
 Rename it:
-panorama_2.png
+panorama_2
 
-West (panorama_3)
+#### West (panorama_3)
 
 Run:
-/tp @s ~ ~ ~ 270 0
+`/tp @s ~ ~ ~ 270 0`
 
 Take a screenshot.
 Rename it:
-panorama_3.png
+panorama_3
 
-7. Capture the Vertical Images
+#### 7. Capture the Vertical Images
 
 These images must match the rotation of panorama_0.
 
-Up (panorama_4)
+#### Up (panorama_4)
 
 Run:
-/tp @s ~ ~ ~ 0 -90
+`/tp @s ~ ~ ~ 0 -90`
 
 Take a screenshot.
 Rename it:
-panorama_4.png
+panorama_4
 
-Down (panorama_5)
+#### Down (panorama_5)
 
 Run:
-/tp @s ~ ~ ~ 0 90
+`/tp @s ~ ~ ~ 0 90`
 
 Take a screenshot.
 Rename it:
-panorama_5.png
+panorama_5
 
-8. Add Images to the Resource Pack
+### 8. Add Images to the Resource Pack
 
 You may:
 
-Download a panorama template from the provided link, or
+Download a panorama template from the [here](url), or navigate to `assets/minecraft/textures/gui/title/background` in your own resource pack.
 
-Navigate manually to:
+Paste all six panorama images into the folder located at `assets/minecraft/textures/gui/title/background`.
 
-assets/minecraft/textures/gui/title/background
-
-Paste all six panorama images into this folder.
-
-9. Verify In-Game
+### 9. Verify In-Game
 
 Apply the resource pack in Minecraft.
 
@@ -184,12 +175,8 @@ Confirm the panorama rotates smoothly with no seams or distortion.
 
 Common Mistakes
 
-Using an incorrect resolution (must be 1024 × 1024)
-
-Moving between screenshots
-
-Incorrect FOV value
-
-Misaligned up or down images
-
-Incorrect file names
+* Using an incorrect resolution (must be 1024 × 1024)
+* Moving between screenshots
+* Incorrect FOV value
+* Misaligned up or down images
+* Incorrect file names
