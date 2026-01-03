@@ -76,6 +76,16 @@ Before taking any screenshots:
 * Open the screenshots folder
 * Keep this folder open. All screenshots will appear here immediately after capture.
 
+### MAC
+
+* Open Finder
+* In the top menu bar, click **Go**
+* Hold the option key 
+  → Library will appear in the menu
+* Click Library
+* Navigate to `Application Support/minecraft/screenshots`
+* Keep this folder open All screenshots will appear here immediately after capture. 
+
 ## 4. Freeze the Environment
 
 To prevent any movement inconsistencies, run the following command:
