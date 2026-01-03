@@ -50,7 +50,7 @@ Any alteration from these requirements may result in improper scaling, visual di
 
 ## 1. Create a Dedicated Minecraft Instance
 
-Create a new Minecraft instance and set the game resolution to `1024 × 1024`. A square resolution is required, however other resolutions like `1440 x 1440` do work. `1024 x 1024` is always recommended to avoid any conflictions.
+Create a new Minecraft instance and set the game resolution to `1024 × 1024`. A square resolution is required, however other resolutions like `1440 x 1440` do work. `1024 x 1024` is always recommended to avoid any conflicts.
 <br>
 
 <img width="518" height="537" alt="image" src="https://github.com/user-attachments/assets/29555e3c-6eec-4db8-9ffd-102a1ea05de0" />
@@ -109,7 +109,7 @@ Additionally in older versions remove or disable nearby mobs to prevent movement
 
 ## 5. Configure Camera Settings
 
-Before taking screenshots, open Settings and set the Field of View (FOV) to exactly 90. This is critical for proper panorama projection.
+Before taking screenshots, open Settings and set the Field of View (FOV) to exactly 90. This is critical for proper panoramic projection.
 <br>
 
 ## 6. Capture the Side Images
