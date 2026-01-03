@@ -180,7 +180,7 @@ panorama_5
 
 You may:
 
-Download a panorama template from the [here](url), or navigate to `assets/minecraft/textures/gui/title/background` in your own resource pack.
+Download a panorama template from the [here](https://github.com/Nycto9648/PackExamples/tree/main/Panorama%20Example), or navigate to `assets/minecraft/textures/gui/title/background` in your own resource pack.
 
 Paste all six panorama images into the folder located at `assets/minecraft/textures/gui/title/background`.
 <br>
