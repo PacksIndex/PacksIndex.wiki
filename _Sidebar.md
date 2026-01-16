@@ -1,2 +1,2 @@
 # Incorrect or Missing Info?
-### Help us correct it! If you notice any typos, incorrect or missing information, please create a issue in this repository OR make a support ticket at [Packs Lab](https://discord.gg/nNup3ucRNB).
+Help us correct it! If you notice any typos, incorrect or missing information, please create a issue in this repository OR make a support ticket at [Packs Lab](https://discord.gg/nNup3ucRNB).
