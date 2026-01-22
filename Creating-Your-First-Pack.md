@@ -85,19 +85,15 @@ MyFirstPack/
 
 ## 5. Linking the Model to Minecraft
 
-Example model JSON:
+When you export your model from Blockbench, it already knows which texture to use. The **only thing you need to do** is make sure the PNG texture is saved in:
 
-```json
-{
-  "parent": "item/generated",
-  "textures": {
-    "layer0": "minecraft:item/<your_texture_name>"
-  }
-}
+```
+assets/minecraft/textures/item/
 ```
 
-- Replace `<your_texture_name>` with the name of your PNG file (without `.png`).  
-- `parent: "item/generated"` is the simplest base model type.
+- The model JSON will automatically reference this texture.  
+- No manual editing of the JSON is required at this stage.
+
 
 ---
 
