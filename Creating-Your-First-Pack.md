@@ -59,10 +59,10 @@ MyFirstPack/
 │  └─ minecraft/
 │     ├─ models/
 │     │  └─ item/
-│     │     └─ apple.json
+│     │     └─ (your model's json will go here)
 │     └─ textures/
 │        └─ item/
-│           └─ apple.png
+│           └─ (your model's png will go here)
 ```
 
 - `models/item/` → holds your model JSON files.  
