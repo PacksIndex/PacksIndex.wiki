@@ -99,11 +99,11 @@ assets/minecraft/textures/item/
 
 ## 6. Testing Your Pack
 
-1. Open Minecraft 1.21.11.
+1. Open Minecraft 
 2. Go to **Options → Resource Packs**.
 3. Move your resource pack folder (or ZIP it) into the resource packs folder if needed.
 4. Enable the pack.
-5. Spawn or hold the item associated with your model—you should see your 3D model appear.
+5. Spawn or hold the item associated with your model—you should see your model appear.
 
 ---
 
@@ -111,7 +111,7 @@ assets/minecraft/textures/item/
 
 - **Model does not appear?** Check folder structure, filenames, and JSON syntax.  
 - **Texture is wrong or missing?** Make sure the PNG name matches the `layer0` reference in the model JSON.  
-- **Minecraft crashes?** Validate JSON syntax and ensure all referenced files exist.
+- **Pack not appearing?** Make sure your mcmeta is correct, and that you are on 1.21.4+
 
 ---
 
