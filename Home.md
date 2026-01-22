@@ -5,7 +5,7 @@
 The Packs Index is a comprehensive wiki covering all aspects of Minecraft resource packs. It provides detailed explanations, examples, and guidance for both beginners and experienced pack creators.
 
 ### Page Links:
-+ [⭕ Creating Your First Pack](https://github.com/Nycto9648/PacksIndex/wiki/Creating-Your-First-Pack)
++ [🕰️ Creating Your First Pack](https://github.com/Nycto9648/PacksIndex/wiki/Creating-Your-First-Pack)
 + [⭕ Item Components](https://github.com/Nycto9648/PacksIndex/wiki/Item-Components)
 + [🚧 MCMeta Files](https://github.com/Nycto9648/PacksIndex/wiki/MCMeta-Files)
 + [⭕ Block States](https://github.com/Nycto9648/PacksIndex/wiki/Block-States)
