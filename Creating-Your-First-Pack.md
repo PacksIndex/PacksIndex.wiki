@@ -28,7 +28,7 @@ For a modern Minecraft 1.21.11 pack, your `pack.mcmeta` should look like this:
   "pack": {
     "pack_format": 15,
     "description": [
-       "My First Resource Pack – 3D Apples Example"
+       "My First Resource Pack"
     ],
     "supported_formats": {
       "min_inclusive": 15,
