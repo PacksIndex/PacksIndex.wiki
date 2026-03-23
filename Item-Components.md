@@ -10,10 +10,10 @@ Item Components is part of the newer model definition system for items and is es
 
 The item components system exists to:
 
-Enable override systems for items\
-Improve the readibility of item models\
-Implement more complex item models\
-Allow for the modular definition of items within a resource pack
+- Enable override systems for items\
+- Improve the readibility of item models\
+- Implement more complex item models\
+- Allow for the modular definition of items within a resource pack
 
 ## Core Concepts
 
