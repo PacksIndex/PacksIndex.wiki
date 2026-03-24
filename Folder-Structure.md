@@ -4,7 +4,7 @@ Create the following folder layout inside `MyFirstPack`:
 <br>
 ![packsindexinfonewbie](https://github.com/user-attachments/assets/81285a77-977b-4a56-b173-7b1579e72e2a)
 ```
-MyFirstPack/
+/MyFirstPack/
 ├─ pack.mcmeta
 ├─ assets/
 │  └─ minecraft/
