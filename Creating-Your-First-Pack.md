@@ -12,5 +12,5 @@ Minecraft resource packs can be quite frustrating and at moments you will not un
 - A ready-to-learn mindset
 - Patience
 
-[**Proceed to Preparing Your Workspace →**](https://github.com/PacksIndex/PacksIndex/wiki/Preparing-Your-Workspace) <br>
-[**← Home**](https://github/com/PacksIndex/PacksIndex/wiki)
+`[**Proceed to Preparing Your Workspace →**](https://github.com/PacksIndex/PacksIndex/wiki/Preparing-Your-Workspace)` <br>
+`[**← Home**](https://github/com/PacksIndex/PacksIndex/wiki)`
