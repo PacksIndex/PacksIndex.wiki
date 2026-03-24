@@ -6,7 +6,7 @@ This system allows models to reuse existing geometry, textures, and rendering lo
 
 A parent model acts as a base template, and child models extend or override parts of it.
 
----
+
 
 ## How Parent Models Work
 
@@ -27,7 +27,7 @@ The child model can then override or add:
 - Display settings
 - Custom model data rules
 
----
+
 
 ## Why Parent Models Exist
 
@@ -37,7 +37,7 @@ Parent models are used to:
 - Provide default behaviors for items
 - Enable layered model systems (especially for tools and custom items)
 
----
+
 
 ## Common Built-In Minecraft Parent Models
 
@@ -56,7 +56,7 @@ Minecraft provides several default parent models you can use directly:
 - `minecraft:item/handheld_rod`
   - Used for fishing rods and similar items with angled hold behavior
 
----
+
 
 ### Block/Model Parents
 
@@ -72,7 +72,7 @@ Minecraft provides several default parent models you can use directly:
 - `minecraft:block/carpets`
   - Flat top surface block style
 
----
+
 
 ### Utility Parents
 
@@ -83,7 +83,7 @@ Minecraft provides several default parent models you can use directly:
 - `minecraft:block/template_*`
   - Internal templates used by Minecraft for consistent block behavior
 
----
+
 
 ## Parent + Child Relationship
 
@@ -108,7 +108,7 @@ The child provides:
 - overrides
 - custom behavior
 
----
+
 
 ## Important Rules
 
@@ -117,7 +117,6 @@ The child provides:
 - Child models override only what they explicitly redefine
 - Missing fields are inherited from the parent
 
----
 
 ## How This Connects to Custom Models
 
@@ -128,7 +127,7 @@ Parent models are the foundation for systems like:
 
 Most advanced resource packs rely heavily on chaining parents to build modular item systems.
 
----
+
 
 ## Summary
 A parent model in Minecraft is a reusable JSON base model that defines default structure and behavior. All custom models build on top of these parents to avoid duplication and maintain consistency across resource packs.
