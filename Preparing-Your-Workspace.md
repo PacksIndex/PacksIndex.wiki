@@ -12,4 +12,5 @@
    Example: `MyFirstPack`  
    This folder will contain all textures, models, and the metadata file.
 
-[**Proceed to Creating the `pack.mcmeta` File →**](https://github.com/PacksIndex/PacksIndex/wiki/Creating-the-pack.mcmeta-File) 
+[**Proceed to Creating the `pack.mcmeta` File →**](https://github.com/PacksIndex/PacksIndex/wiki/Creating-the-pack.mcmeta-File) <br>
+[**← Before You Begin**](https://github.com/PacksIndex/PacksIndex/wiki/Creating-Your-First-Pack)
