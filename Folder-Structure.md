@@ -1,7 +1,8 @@
 # Folder Structure
 
 Create the following folder layout inside `MyFirstPack`:
-
+<br>
+![packsindexinfonewbie](https://github.com/user-attachments/assets/81285a77-977b-4a56-b173-7b1579e72e2a)
 ```
 MyFirstPack/
 ├─ pack.mcmeta
@@ -17,6 +18,5 @@ MyFirstPack/
 
 - `models/item/` → holds your model JSON files.  
 - `textures/item/` → holds PNG textures used by the models.  
-![packsindexinfonewbie](https://github.com/user-attachments/assets/81285a77-977b-4a56-b173-7b1579e72e2a)
 
 #### **Important:** Filenames are **case-sensitive**.
