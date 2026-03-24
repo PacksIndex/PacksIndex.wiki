@@ -10,6 +10,6 @@ Minecraft resource packs can be quite frustrating and at moments you will not un
 - A installed text editor (Ex. Notepad, TextEdit, Kate)
 - A installed file manager (Ex. File Explorer, Finder, Nautilus) 
 - A ready-to-learn mindset
-- <span style="color:red">Patience
+- Patience
 
 ## [Proceed to Preparing Your Workspace ➤](https://github.com/PacksIndex/PacksIndex/wiki/Preparing-Your-Workspace) 
