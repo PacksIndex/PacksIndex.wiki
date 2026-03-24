@@ -18,7 +18,8 @@ In a model JSON file, the parent is defined like this:
 ```
 
 This tells Minecraft:
-> “Use this existing model as the base, then apply my changes on top.”
+
+⤷ “Use this existing model as the base, then apply my changes on top.”
 
 The child model can then override or add:
 - Textures
@@ -38,7 +39,7 @@ Parent models are used to:
 
 
 
-## Common Built-In Minecraft Parent Models
+## Built-In Minecraft Parent Models
 
 Minecraft provides several default parent models you can use directly:
 
@@ -115,18 +116,6 @@ The child provides:
 - Parent chains can stack (a parent can have a parent)
 - Child models override only what they explicitly redefine
 - Missing fields are inherited from the parent
-
-
-## How This Connects to Custom Models
-
-Parent models are the foundation for systems like:
-- Custom Model Data
-- Override-based item systems (legacy)
-- Conditional rendering pipelines
-
-Most advanced resource packs rely heavily on chaining parents to build modular item systems.
-
-
 
 ## Summary
 A parent model in Minecraft is a reusable JSON base model that defines default structure and behavior. All custom models build on top of these parents to avoid duplication and maintain consistency across resource packs.
