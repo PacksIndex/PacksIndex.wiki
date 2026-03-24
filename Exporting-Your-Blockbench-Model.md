@@ -6,7 +6,7 @@ If you would like to create your own model, follow [this tutorial]()
 2. Go to **File → Export → Export Java Model**.
 3. Save the model JSON into `assets/minecraft/models/item/`.
 4. Save the corresponding PNG texture into `assets/minecraft/textures/item/`.
-### MAKE GIF
+### GIF PLACEHOLDER
 > Make sure the texture filename matches what your model JSON references.
 
 
