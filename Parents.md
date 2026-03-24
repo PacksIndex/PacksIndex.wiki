@@ -9,6 +9,7 @@ A parent model acts as a base template, and child models extend or override part
 ## How Parent Models Work
 
 In a model JSON file, the parent is defined like this:
+> For the sake of example we will be using `minecraft:item/generated`
 
 ```json
 {
