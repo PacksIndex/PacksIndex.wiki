@@ -12,4 +12,4 @@ Minecraft resource packs can be quite frustrating and at moments you will not un
 - A ready-to-learn mindset
 - Patience
 
-## ➤
+## Proceed to MCMeta ➤
