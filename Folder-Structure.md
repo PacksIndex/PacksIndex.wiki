@@ -20,3 +20,6 @@ MyFirstPack/
 - `textures/item/` → holds PNG textures used by the models.  
 
 #### **Important:** Filenames are **case-sensitive**.
+<br>
+[**Proceed to Exporting Your Blockbench Model →**](https://github.com/PacksIndex/PacksIndex/wiki/Exporting-Your-Blockbench-Model) <br>
+[**← Creating the pack.mcmeta File**](https://github.com/PacksIndex/PacksIndex/wiki/Creating-the-pack.mcmeta-File)
