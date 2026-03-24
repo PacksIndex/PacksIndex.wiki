@@ -19,3 +19,4 @@
 - Use overlays or advanced JSON features once comfortable.  
 
 ### This is the foundation of creating modern Minecraft resource packs.
+[**← Exporting Your Blockbench Model**](https://github.com/PacksIndex/PacksIndex/wiki/Exporting-Your-Blockbench-Model)
