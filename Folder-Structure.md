@@ -16,8 +16,8 @@ Create the following folder layout inside `MyFirstPack`:
 │           └─ (your model's PNG will go here)
 ```
 
-- `models/item/` → holds your model JSON files.  
-- `textures/item/` → holds PNG textures used by the models.  
+- `/models/item/` → holds your model JSON files.  
+- `/textures/item/` → holds PNG textures used by the models.  
 
 #### **Important:** Filenames are **case-sensitive**.
 <br>
