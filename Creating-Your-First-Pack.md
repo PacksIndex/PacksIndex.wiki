@@ -3,12 +3,11 @@
 > This guide will take you from **zero to your first working 3D model** in Minecraft.  
 
 
-## 1. Preparing Your Workspace
+### Before We Begin
+Minecraft resource packs can be quite frustrating and at moments you will not understand why something is not working. When going through any part of this wiki it is strongly recommended you do not skim read. Like any book you will miss crucial information very easily. Aside from this, make sure you have all of following:
 
-1. **Open your resource packs folder**:
-   - **Easiest way:** In Minecraft, go to **Options → Resource Packs → Open Pack Folder**.
-   - **Alternative (manual)**:
-     - Windows: `C:\Users\<YourName>\AppData\Roaming\.minecraft\resourcepacks`
-     - Mac: `~/Library/Application Support/minecraft/resourcepacks`
-     - Linux: `~/.minecraft/resourcepacks`
-
+- A computer that support Minecraft: Java Edition 
+- A installed text editor (Ex. Notepad, TextEdit, Kate)
+- A installed file manager (Ex. File Explorer, Finder, Nautilus) 
+- A ready-to-learn mindset
+- Patience
