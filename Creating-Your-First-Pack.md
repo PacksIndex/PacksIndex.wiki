@@ -1,6 +1,6 @@
 # How to Make Your First Resource Pack (Minecraft 1.21.11)
 
-> This guide will take you from **zero to your first working 3D model** in Minecraft.  
+> This guide will take you from **zero to your first working resource pack** in Minecraft.  
 
 
 ### Before We Begin
