@@ -8,5 +8,8 @@
      - Windows: `C:\Users\<YourName>\AppData\Roaming\.minecraft\resourcepacks`
      - Mac: `~/Library/Application Support/minecraft/resourcepacks`
      - Linux: `~/.minecraft/resourcepacks`
+3. **Create a new folder** for your resource pack.  
+   Example: `MyFirstPack`  
+   This folder will contain all textures, models, and the metadata file.
 
 ## [Proceed to Preparing Your Workspace ➤](https://github.com/PacksIndex/PacksIndex/wiki/Preparing-Your-Workspace) 
