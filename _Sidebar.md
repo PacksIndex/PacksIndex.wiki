@@ -5,6 +5,6 @@
 <br>
 
 # Quicklinks
-[Homepage](https://github.com/PacksIndex/PacksIndex/wiki))
-[Packs Lab Website](https://packslab.com)
-[Packs Lab Discord](https://discord.gg/nNup3ucRNB)
+### [Homepage](https://github.com/PacksIndex/PacksIndex/wiki) <br>
+### [Packs Lab Website](https://packslab.com) <br>
+### [Packs Lab Discord](https://discord.gg/nNup3ucRNB) <br>
