@@ -13,4 +13,4 @@ Minecraft resource packs can be quite frustrating and at moments you will not un
 - Patience
 
 ## [Proceed to Preparing Your Workspace →](https://github.com/PacksIndex/PacksIndex/wiki/Preparing-Your-Workspace) 
-## [ ← Home](https://github/com/PacksIndex/PacksIndex/wiki)
+ [ ← Home](https://github/com/PacksIndex/PacksIndex/wiki)
