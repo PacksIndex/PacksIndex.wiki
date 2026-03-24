@@ -1,4 +1,4 @@
-Exporting Your Blockbench Model
+# Exporting Your Blockbench Model
 
 If you don't have a Blockbench File you can download a example file [here]().
 If you would like to create your own model, follow [this tutorial]()
