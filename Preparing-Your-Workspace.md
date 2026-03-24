@@ -8,3 +8,5 @@
      - Windows: `C:\Users\<YourName>\AppData\Roaming\.minecraft\resourcepacks`
      - Mac: `~/Library/Application Support/minecraft/resourcepacks`
      - Linux: `~/.minecraft/resourcepacks`
+
+## [Proceed to Preparing Your Workspace ➤](https://github.com/PacksIndex/PacksIndex/wiki/Preparing-Your-Workspace) 
