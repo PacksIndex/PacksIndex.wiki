@@ -9,7 +9,7 @@
      - Mac: `~/Library/Application Support/minecraft/resourcepacks`
      - Linux: `~/.minecraft/resourcepacks`
 3. **Create a new folder** for your resource pack.  
-   Example: `MyFirstPack`  
+   Example: `/MyFirstPack/`  
    This folder will contain all textures, models, and the metadata file.
 
 [**Proceed to Creating the `pack.mcmeta` File →**](https://github.com/PacksIndex/PacksIndex/wiki/Creating-the-pack.mcmeta-File) <br>
