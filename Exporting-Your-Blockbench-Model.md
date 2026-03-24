@@ -22,4 +22,4 @@ assets/minecraft/textures/item/
 
 
 [**Proceed to Testing Your Pack →**](https://github.com/PacksIndex/PacksIndex/wiki/Testing-Your-Pack) <br>
-[**← Creating the pack.mcmeta File**](https://github.com/PacksIndex/PacksIndex/wiki/Creating-the-pack.mcmeta-File)
+[**← Folder Structure**](https://github.com/PacksIndex/PacksIndex/wiki/Folder-Structure)
