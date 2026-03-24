@@ -21,5 +21,6 @@ For a modern Minecraft 1.21.11 pack, your `pack.mcmeta` should look like this:
 
 - Save this file as **`pack.mcmeta`** inside your resource pack folder (`MyFirstPack`).  
 - This is all you need for a simple beginner pack.
+<br>
 [**Proceed to Folder Structure →**](https://github.com/PacksIndex/PacksIndex/wiki/Folder-Structure) <br>
 [**← Preparing Your Workspace**](https://github.com/PacksIndex/PacksIndex/wiki/Preparing-Your-Workspace)
