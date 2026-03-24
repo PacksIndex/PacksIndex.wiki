@@ -18,4 +18,4 @@ MyFirstPack/
 - `models/item/` → holds your model JSON files.  
 - `textures/item/` → holds PNG textures used by the models.  
 
-**Important:** Filenames are **case-sensitive**.
+#### **Important:** Filenames are **case-sensitive**.
