@@ -3,7 +3,7 @@
 1. Open Minecraft: Java Edition 1.21.11
 
 2. **Open your resource packs folder**:
-   - **Easiest way:** In Minecraft, go to **Options → Resource Packs → Open Pack Folder**.
+   - **Easiest way:** In Minecraft, hit esc, go to **Options → Resource Packs → Open Pack Folder**.
    - **Alternative (manual)**:
      - Windows: `C:\Users\<YourName>\AppData\Roaming\.minecraft\resourcepacks`
      - Mac: `~/Library/Application Support/minecraft/resourcepacks`
