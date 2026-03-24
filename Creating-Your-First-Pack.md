@@ -2,7 +2,6 @@
 
 This guide will take you from **zero to your first working 3D model** in Minecraft.  
 
----
 
 ## 1. Preparing Your Workspace
 
