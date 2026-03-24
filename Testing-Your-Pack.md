@@ -18,4 +18,4 @@
 - Experiment with rotations, layers, and simple animations.  
 - Use overlays or advanced JSON features once comfortable.  
 
-This is the foundation of creating modern Minecraft resource packs.
+### This is the foundation of creating modern Minecraft resource packs.
