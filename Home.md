@@ -29,5 +29,5 @@ The Packs Index is a comprehensive wiki covering all aspects of Minecraft resour
 
 
 ### Sources:
-[The Minecraft Wiki](https://share.google/lypvyRk4z6vQOHfl8)
+[The Minecraft Wiki](https://share.google/lypvyRk4z6vQOHfl8) <br>
 [Shaders Documentation](https://docs.google.com/document/d/1eS--GVsi2OY1n6HPhCDMCyrc5VHPLSS4iOpSz018IrM/edit?tab=t.doodm6cdmo1y#heading=h.pj60z6fg02ap)
