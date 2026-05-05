@@ -10,7 +10,7 @@ The Packs Index is a comprehensive wiki covering all aspects of Minecraft resour
 + [🚧 MCMeta Files](https://github.com/Nycto9648/PacksIndex/wiki/MCMeta-Files)
 + [⭕ Block States](https://github.com/Nycto9648/PacksIndex/wiki/Block-States)
 + [Custom Model Data](https://github.com/Nycto9648/PacksIndex/wiki/Custom-Model-Data)
-+ [⭕ Fonts](https://github.com/Nycto9648/PacksIndex/wiki/Fonts-&-Unicodes)
++ [⭕ Fonts](https://github.com/Nycto9648/PacksIndex/wiki/Fonts)
 + [🚧 GUIs](https://github.com/Nycto9648/PacksIndex/wiki/GUIs)
 + [⭕ Language](https://github.com/Nycto9648/PacksIndex/wiki/Language)
 + [🚧 Parents](https://github.com/Nycto9648/PacksIndex/wiki/Parents)
