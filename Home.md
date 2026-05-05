@@ -22,7 +22,7 @@ The Packs Index is a comprehensive wiki covering all aspects of Minecraft resour
 + [⭕ Version Overlays](https://github.com/Nycto9648/PacksIndex/wiki/Version-Overlays)
 + [⭕ Troubleshooting & FAQ](https://github.com/Nycto9648/PacksIndex/wiki/Troubleshooting-&-FAQ)
 ### Credits:
-| Username | Role | Donation Link |
+| Username | Role | Donation Link | <br>
 [Nycto](https://github.com/Nycto9648) - Lead Author - [Buy me a coffee!](https://buymeacoffee.com/nyctottv) <br>
 [Park](https://github.com/alexander-prk) - Reviewer
 
@@ -30,6 +30,6 @@ The Packs Index is a comprehensive wiki covering all aspects of Minecraft resour
 
 
 ### Sources:
-| Website| Author |
+| Website| Author | <br>
 [The Minecraft Wiki](https://share.google/lypvyRk4z6vQOHfl8) - The Minecraft Community <br>
 [Shaders Documentation](https://docs.google.com/document/d/1eS--GVsi2OY1n6HPhCDMCyrc5VHPLSS4iOpSz018IrM/edit?tab=t.doodm6cdmo1y#heading=h.pj60z6fg02ap) - ShrimpSnail
