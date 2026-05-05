@@ -16,7 +16,7 @@ The Packs Index is a comprehensive wiki covering all aspects of Minecraft resour
 + [⭕ Language](https://github.com/Nycto9648/PacksIndex/wiki/Language)
 + [🚧 Parents](https://github.com/Nycto9648/PacksIndex/wiki/Parents)
 + [⭕ Particles](https://github.com/Nycto9648/PacksIndex/wiki/Particles)
-+ [⭕ Shaders, Optifine, and MCPatcher](https://github.com/Nycto9648/PacksIndex/wiki/Shaders,-Optifine,-and-MCPatcher)
++ [⭕ Shaders](https://github.com/Nycto9648/PacksIndex/wiki/Shaders)
 + [⭕ Sounds](https://github.com/Nycto9648/PacksIndex/wiki/Sounds)
 + [⭕ Texture Overlays](https://github.com/Nycto9648/PacksIndex/wiki/Overlays)
 + [⭕ Version Overlays](https://github.com/Nycto9648/PacksIndex/wiki/Version-Overlays)
