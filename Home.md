@@ -17,7 +17,7 @@ The Packs Index is a comprehensive wiki covering all aspects of Minecraft resour
 + [🚧 Parents](https://github.com/Nycto9648/PacksIndex/wiki/Parents)
 + [⭕ Particles](https://github.com/Nycto9648/PacksIndex/wiki/Particles)
 + [⭕ Shaders](https://github.com/Nycto9648/PacksIndex/wiki/Shaders)
-+ [⭕ Sounds](https://github.com/Nycto9648/PacksIndex/wiki/Sounds)
++ [🚧 Sounds](https://github.com/Nycto9648/PacksIndex/wiki/Sounds)
 + [⭕ Oversized GUI's](https://github.com/Nycto9648/PacksIndex/wiki/Overlays)
 + [⭕ Version Overlays](https://github.com/Nycto9648/PacksIndex/wiki/Version-Overlays)
 + [⭕ Troubleshooting & FAQ](https://github.com/Nycto9648/PacksIndex/wiki/Troubleshooting-&-FAQ)
