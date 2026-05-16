@@ -1,63 +1,57 @@
-# Sounds
+# 🔊 Sounds
 
-Sounds are one of the most important systems in Minecraft resource packs.  
-Unlike textures or models, sounds are event-based. They are triggered by actions in-game such as walking, opening inventories, breaking blocks, entity actions, ambience, music, UI interactions, and more.
+Sounds are a major part of Minecraft resource packs.  
+Unlike textures or models, sounds are event-based and play during gameplay actions such as breaking blocks, opening GUIs, ambience, combat, music, and more.
 
 Minecraft allows you to:
-- Replace existing vanilla sounds
-- Add completely custom sounds
-- Create custom sound events for maps, servers, or plugins
+- Replace vanilla sounds
+- Add custom sounds
+- Create entirely new sound events
 
-Because of this, sound design is heavily used in:
+This is heavily used in:
 - RPG packs
 - Horror packs
 - PvP packs
-- Adventure maps
 - Server resource packs
-- Immersive UI systems
+- Adventure maps
 
 ---
 
 # Requirements
 
-Minecraft only supports specific audio formats and settings.
-
-## Supported File Format
-
-All sound files must use:
+### Supported Format
+Minecraft only supports:
 
 ```text
 .ogg
 ```
 
-Minecraft does not support:
+Unsupported formats:
 - `.mp3`
 - `.wav`
 - `.flac`
 
 ---
 
-# Mono Audio Requirement
-
-Minecraft works best with:
+### Mono Audio
+Minecraft sound files should use:
 
 ```text
 Mono audio
 ```
 
 Stereo audio can cause:
-- Incorrect positional audio
-- Sounds only playing in one ear
-- Broken distance fading
-- Directional issues
+- Broken positional audio
+- One-sided playback
+- Incorrect distance fading
 
-Mono audio allows Minecraft to properly position sounds in 3D space.
+Mono allows Minecraft to properly position sounds in 3D space.
 
 ---
 
 # Folder Structure
 
-Sounds are stored inside:
+Sounds are stored in:
 
 ```text
 assets/<namespace>/sounds/
@@ -69,21 +63,20 @@ Example:
 assets/minecraft/sounds/
 ```
 
-You can organize sounds into folders however you want.
-
-Example:
+Recommended organization:
 
 ```text
-assets/minecraft/sounds/custom/
-assets/minecraft/sounds/ui/
-assets/minecraft/sounds/weapons/
+sounds/ui/
+sounds/music/
+sounds/weapons/
+sounds/ambient/
 ```
 
 ---
 
 # Replacing Vanilla Sounds
 
-To replace an existing Minecraft sound, use the exact same sound path and filename as vanilla.
+To replace a vanilla sound, use the exact same path and filename.
 
 Example:
 
@@ -91,14 +84,14 @@ Example:
 assets/minecraft/sounds/random/explode.ogg
 ```
 
-This replaces the default explosion sound.
+This replaces Minecraft’s default explosion sound.
 
 ---
 
 # Adding Custom Sounds
 
 Custom sounds require:
-1. The `.ogg` file
+1. An `.ogg` file
 2. A `sounds.json` entry
 
 Example file:
@@ -111,7 +104,7 @@ assets/minecraft/sounds/custom/bell.ogg
 
 # sounds.json
 
-`sounds.json` registers sounds so Minecraft can use them.
+`sounds.json` registers sound events.
 
 Location:
 
@@ -119,8 +112,7 @@ Location:
 assets/minecraft/sounds.json
 ```
 
-Example:
-
+### Example
 ```json
 {
   "custom.bell": {
@@ -131,37 +123,17 @@ Example:
 }
 ```
 
----
-
-# Understanding Sound Paths
-
-This line:
-
-```json
-"custom/bell"
-```
-
-points to:
-
-```text
-assets/minecraft/sounds/custom/bell.ogg
-```
-
-Do NOT include:
-- `.ogg`
-- `sounds/`
-
-Minecraft automatically handles those.
+- `"custom.bell"` = sound event ID  
+- `"custom/bell"` = path to the sound file  
+- Do not include `.ogg`
 
 ---
 
-# Playing Custom Sounds
+# Playing Sounds
 
 Custom sounds can be played using commands.
 
-Example:
-
-```mcfunction
+```minecraft
 /playsound minecraft:custom.bell master @a
 ```
 
@@ -175,32 +147,26 @@ Format:
 
 # Sound Categories
 
-Minecraft separates sounds into categories.
-
-Common categories include:
+Minecraft separates sounds into categories such as:
 - `master`
 - `music`
 - `record`
-- `weather`
 - `block`
 - `hostile`
-- `neutral`
 - `player`
 - `ambient`
 - `voice`
 
-These categories control:
+These control:
 - Volume sliders
 - Audio grouping
-- Priority handling
+- Sound priority
 
 ---
 
 # Multiple Variations
 
-A sound event can contain multiple sound files.
-
-Example:
+A single sound event can contain multiple files.
 
 ```json
 {
@@ -214,29 +180,31 @@ Example:
 }
 ```
 
-Minecraft randomly chooses one each time.
+Minecraft randomly selects one each time the sound plays.
 
-This is commonly used for:
+Useful for:
 - Footsteps
 - Weapon impacts
-- Ambient sounds
 - UI clicks
+- Ambient effects
 
 ---
 
 # Volume and Pitch
 
-You can customize individual sounds directly in `sounds.json`.
+Individual sounds can modify:
+- Volume
+- Pitch
+- Streaming behavior
 
-Example:
-
+### Example
 ```json
 {
   "custom.machine": {
     "sounds": [
       {
         "name": "custom/machine",
-        "volume": 0.7,
+        "volume": 0.8,
         "pitch": 1.2
       }
     ]
@@ -248,9 +216,7 @@ Example:
 
 # Streaming Music
 
-Long music tracks should use streaming.
-
-Example:
+Large music tracks should use streaming.
 
 ```json
 {
@@ -265,106 +231,54 @@ Example:
 }
 ```
 
-This prevents large tracks from being fully loaded into memory.
+This prevents long audio from fully loading into memory.
 
 ---
 
 # Common Issues
 
-## Sound Does Not Play
-
+### Sound Does Not Play
 Usually caused by:
-- Incorrect path
+- Wrong path
 - Missing `sounds.json`
-- Wrong namespace
-- Invalid JSON formatting
-- Using unsupported file formats
+- Invalid JSON
+- Unsupported file format
 
----
-
-## Sound Plays But Is Broken
-
+### Sound Plays Incorrectly
 Usually caused by:
 - Stereo audio
 - Corrupted `.ogg`
 - Incorrect export settings
 
----
+### Changes Do Not Update
+Reload the pack using:
 
-## Minecraft Ignores Changes
-
-Try:
 ```text
 F3 + T
 ```
 
-This reloads the resource pack without restarting the game.
-
 ---
 
-# Recommended Audio Tools
+# Recommended Tools
 
-Popular programs for creating and editing `.ogg` files:
-
+Popular audio editors:
 - Audacity
 - REAPER
 - Adobe Audition
 - FL Studio
 
-Most editors can export directly to `.ogg`.
-
----
-
-# Best Practices
-
-## Keep File Names Clean
-
-Use:
-```text
-ui_click.ogg
-weapon_hit.ogg
-```
-
-Avoid:
-```text
-FINAL_sound_v2_REAL.ogg
-```
-
----
-
-## Organize Sounds Properly
-
-Large packs should separate sounds into folders.
-
-Example:
-
-```text
-sounds/ui/
-sounds/weapons/
-sounds/music/
-sounds/ambient/
-```
-
----
-
-## Use Variations
-
-Repeated identical sounds become noticeable very quickly.
-
-Even small pitch differences can make sounds feel more natural.
+Most can export directly to `.ogg`.
 
 ---
 
 # Final Notes
 
-Sound design is one of the fastest ways to make a resource pack feel professional.
+Good sound design dramatically improves immersion.
 
 Even simple changes like:
 - Better UI clicks
 - Cleaner ambience
-- Improved combat sounds
 - Custom music
+- Improved combat sounds
 
 can completely change how Minecraft feels to play.
-
-Many modern packs rely heavily on sound design to create immersion, atmosphere, and identity.
