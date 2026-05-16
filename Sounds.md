@@ -1,25 +1,22 @@
 # 🔊 Sounds
 
 Sounds are a major part of Minecraft resource packs.  
-Unlike textures or models, sounds are event-based and play during gameplay actions such as breaking blocks, opening GUIs, ambience, combat, music, and more.
+Unlike textures or models, sounds are event-based and play during gameplay actions like combat, ambience, UI interactions, music, block breaking, and more.
 
 Minecraft allows you to:
 - Replace vanilla sounds
 - Add custom sounds
 - Create entirely new sound events
 
-This is heavily used in:
+Used heavily in:
 - RPG packs
 - Horror packs
 - PvP packs
-- Server resource packs
+- Server packs
 - Adventure maps
 
----
+### Requirements
 
-# Requirements
-
-### Supported Format
 Minecraft only supports:
 
 ```text
@@ -31,10 +28,7 @@ Unsupported formats:
 - `.wav`
 - `.flac`
 
----
-
-### Mono Audio
-Minecraft sound files should use:
+Sounds should also use:
 
 ```text
 Mono audio
@@ -45,11 +39,7 @@ Stereo audio can cause:
 - One-sided playback
 - Incorrect distance fading
 
-Mono allows Minecraft to properly position sounds in 3D space.
-
----
-
-# Folder Structure
+### Folder Structure
 
 Sounds are stored in:
 
@@ -72,9 +62,7 @@ sounds/weapons/
 sounds/ambient/
 ```
 
----
-
-# Replacing Vanilla Sounds
+### Replacing Vanilla Sounds
 
 To replace a vanilla sound, use the exact same path and filename.
 
@@ -86,9 +74,7 @@ assets/minecraft/sounds/random/explode.ogg
 
 This replaces Minecraft’s default explosion sound.
 
----
-
-# Adding Custom Sounds
+### Adding Custom Sounds
 
 Custom sounds require:
 1. An `.ogg` file
@@ -100,9 +86,7 @@ Example file:
 assets/minecraft/sounds/custom/bell.ogg
 ```
 
----
-
-# sounds.json
+### sounds.json
 
 `sounds.json` registers sound events.
 
@@ -112,7 +96,8 @@ Location:
 assets/minecraft/sounds.json
 ```
 
-### Example
+Example:
+
 ```json
 {
   "custom.bell": {
@@ -127,9 +112,7 @@ assets/minecraft/sounds.json
 - `"custom/bell"` = path to the sound file  
 - Do not include `.ogg`
 
----
-
-# Playing Sounds
+### Playing Sounds
 
 Custom sounds can be played using commands.
 
@@ -143,9 +126,7 @@ Format:
 /playsound <sound> <source> <targets>
 ```
 
----
-
-# Sound Categories
+### Sound Categories
 
 Minecraft separates sounds into categories such as:
 - `master`
@@ -162,9 +143,7 @@ These control:
 - Audio grouping
 - Sound priority
 
----
-
-# Multiple Variations
+### Multiple Variations
 
 A single sound event can contain multiple files.
 
@@ -188,16 +167,15 @@ Useful for:
 - UI clicks
 - Ambient effects
 
----
-
-# Volume and Pitch
+### Volume and Pitch
 
 Individual sounds can modify:
 - Volume
 - Pitch
 - Streaming behavior
 
-### Example
+Example:
+
 ```json
 {
   "custom.machine": {
@@ -212,9 +190,7 @@ Individual sounds can modify:
 }
 ```
 
----
-
-# Streaming Music
+### Streaming Music
 
 Large music tracks should use streaming.
 
@@ -233,33 +209,30 @@ Large music tracks should use streaming.
 
 This prevents long audio from fully loading into memory.
 
----
+### Common Issues
 
-# Common Issues
-
-### Sound Does Not Play
+#### Sound Does Not Play
 Usually caused by:
 - Wrong path
 - Missing `sounds.json`
 - Invalid JSON
 - Unsupported file format
 
-### Sound Plays Incorrectly
+#### Sound Plays Incorrectly
 Usually caused by:
 - Stereo audio
 - Corrupted `.ogg`
 - Incorrect export settings
 
-### Changes Do Not Update
+#### Changes Do Not Update
+
 Reload the pack using:
 
 ```text
 F3 + T
 ```
 
----
-
-# Recommended Tools
+### Recommended Tools
 
 Popular audio editors:
 - Audacity
@@ -269,9 +242,7 @@ Popular audio editors:
 
 Most can export directly to `.ogg`.
 
----
-
-# Final Notes
+### Final Notes
 
 Good sound design dramatically improves immersion.
 
