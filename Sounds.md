@@ -1,40 +1,20 @@
 # 🔊 Sounds
 
-Sounds are a major part of Minecraft resource packs.  
-Unlike textures or models, sounds are event-based and play during gameplay actions like combat, ambience, UI interactions, music, block breaking, and more.
+Sounds are one of the most important parts of a resource pack.  
+Unlike textures or models, sounds are event-based, meaning they only play when triggered by something in-game such as combat, ambience, UI interactions, music, block breaking, and more.
 
 Minecraft allows you to:
 - Replace vanilla sounds
 - Add custom sounds
 - Create entirely new sound events
 
-Used heavily in:
-- RPG packs
-- Horror packs
-- PvP packs
-- Server packs
-- Adventure maps
+This is heavily used in RPG packs, horror packs, PvP packs, adventure maps, and server resource packs.
 
 ### Requirements
 
-Minecraft only supports:
+Minecraft only supports `.ogg` audio files.  
 
-```text
-.ogg
-```
-
-Unsupported formats:
-- `.mp3`
-- `.wav`
-- `.flac`
-
-Sounds should also use:
-
-```text
-Mono audio
-```
-
-Stereo audio can cause:
+Sounds should also use mono audio. Stereo files can cause:
 - Broken positional audio
 - One-sided playback
 - Incorrect distance fading
@@ -80,7 +60,7 @@ Custom sounds require:
 1. An `.ogg` file
 2. A `sounds.json` entry
 
-Example file:
+Example sound file:
 
 ```text
 assets/minecraft/sounds/custom/bell.ogg
@@ -88,7 +68,7 @@ assets/minecraft/sounds/custom/bell.ogg
 
 ### sounds.json
 
-`sounds.json` registers sound events.
+`sounds.json` registers sound events and tells Minecraft where sounds are located.
 
 Location:
 
@@ -108,13 +88,13 @@ Example:
 }
 ```
 
-- `"custom.bell"` = sound event ID  
-- `"custom/bell"` = path to the sound file  
-- Do not include `.ogg`
+- `"custom.bell"` is the sound event ID  
+- `"custom/bell"` points to the sound file  
+- `.ogg` is omitted automatically
 
 ### Playing Sounds
 
-Custom sounds can be played using commands.
+Custom sounds can be played using `/playsound`.
 
 ```minecraft
 /playsound minecraft:custom.bell master @a
@@ -138,14 +118,11 @@ Minecraft separates sounds into categories such as:
 - `ambient`
 - `voice`
 
-These control:
-- Volume sliders
-- Audio grouping
-- Sound priority
+These categories control volume sliders, grouping, and sound priority.
 
 ### Multiple Variations
 
-A single sound event can contain multiple files.
+A single sound event can contain multiple sound files.
 
 ```json
 {
@@ -159,22 +136,11 @@ A single sound event can contain multiple files.
 }
 ```
 
-Minecraft randomly selects one each time the sound plays.
-
-Useful for:
-- Footsteps
-- Weapon impacts
-- UI clicks
-- Ambient effects
+Minecraft randomly selects one variation each time the sound plays. This is commonly used for footsteps, combat sounds, ambience, and UI effects.
 
 ### Volume and Pitch
 
-Individual sounds can modify:
-- Volume
-- Pitch
-- Streaming behavior
-
-Example:
+Individual sounds can modify their volume and pitch directly inside `sounds.json`.
 
 ```json
 {
@@ -192,7 +158,7 @@ Example:
 
 ### Streaming Music
 
-Large music tracks should use streaming.
+Long music tracks should use streaming.
 
 ```json
 {
@@ -207,26 +173,25 @@ Large music tracks should use streaming.
 }
 ```
 
-This prevents long audio from fully loading into memory.
+This prevents large audio files from being fully loaded into memory.
 
 ### Common Issues
 
 #### Sound Does Not Play
 Usually caused by:
-- Wrong path
+- Incorrect paths
 - Missing `sounds.json`
-- Invalid JSON
-- Unsupported file format
+- Invalid JSON formatting
+- Unsupported file formats
 
 #### Sound Plays Incorrectly
 Usually caused by:
 - Stereo audio
-- Corrupted `.ogg`
+- Corrupted `.ogg` files
 - Incorrect export settings
 
 #### Changes Do Not Update
-
-Reload the pack using:
+Reload the resource pack using:
 
 ```text
 F3 + T
@@ -234,7 +199,7 @@ F3 + T
 
 ### Recommended Tools
 
-Popular audio editors:
+Popular audio editors include:
 - Audacity
 - REAPER
 - Adobe Audition
@@ -244,12 +209,4 @@ Most can export directly to `.ogg`.
 
 ### Final Notes
 
-Good sound design dramatically improves immersion.
-
-Even simple changes like:
-- Better UI clicks
-- Cleaner ambience
-- Custom music
-- Improved combat sounds
-
-can completely change how Minecraft feels to play.
+Good sound design dramatically improves immersion. Even small changes like cleaner ambience, better UI clicks, or custom combat sounds can completely change how Minecraft feels to play.
