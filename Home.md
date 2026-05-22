@@ -4,23 +4,44 @@
 ### Description:
 The Packs Index is a comprehensive wiki covering all aspects of Minecraft resource packs. It provides detailed explanations, examples, and guidance for both beginners and experienced pack creators.
 
-### Page Links:
+## Getting Started
+
 + [🚧 Creating Your First Pack](https://github.com/Nycto9648/PacksIndex/wiki/Creating-Your-First-Pack)
-+ [🚧 Item Components](https://github.com/Nycto9648/PacksIndex/wiki/Item-Components)
 + [🚧 MCMeta Files](https://github.com/Nycto9648/PacksIndex/wiki/MCMeta-Files)
-+ [⭕ Block States](https://github.com/Nycto9648/PacksIndex/wiki/Block-States)
-+ [Custom Model Data](https://github.com/Nycto9648/PacksIndex/wiki/Custom-Model-Data)
++ [⭕ Language](https://github.com/Nycto9648/PacksIndex/wiki/Language)
 + [⭕ Fonts](https://github.com/Nycto9648/PacksIndex/wiki/Fonts)
 + [⭕ Unicodes/Glyphs](https://github.com/Nycto9648/PacksIndex/wiki/Unicodes)
-+ [🚧 GUIs](https://github.com/Nycto9648/PacksIndex/wiki/GUIs)
-+ [⭕ Language](https://github.com/Nycto9648/PacksIndex/wiki/Language)
+
+## Core Resource Pack Systems
+
 + [🚧 Parents](https://github.com/Nycto9648/PacksIndex/wiki/Parents)
-+ [⭕ Particles](https://github.com/Nycto9648/PacksIndex/wiki/Particles)
-+ [⭕ Shaders](https://github.com/Nycto9648/PacksIndex/wiki/Shaders)
++ [Custom Model Data](https://github.com/Nycto9648/PacksIndex/wiki/Custom-Model-Data)
++ [🚧 Item Components](https://github.com/Nycto9648/PacksIndex/wiki/Item-Components)
++ [⭕ Block States](https://github.com/Nycto9648/PacksIndex/wiki/Block-States)
+
+## Asset Types
+
++ ⭕ Items
++ ⭕ Blocks
++ ⭕ Armor
++ ⭕ Skins
+
+## Audio & Visual Systems
+
 + [🚧 Sounds](https://github.com/Nycto9648/PacksIndex/wiki/Sounds)
++ [⭕ Particles](https://github.com/Nycto9648/PacksIndex/wiki/Particles)
++ [🚧 GUIs](https://github.com/Nycto9648/PacksIndex/wiki/GUIs)
 + [⭕ Oversized GUI's](https://github.com/Nycto9648/PacksIndex/wiki/Overlays)
++ [⭕ Shaders](https://github.com/Nycto9648/PacksIndex/wiki/Shaders)
+
+## Compatibility & Maintenance
+
 + [⭕ Version Overlays](https://github.com/Nycto9648/PacksIndex/wiki/Version-Overlays)
+
+## Help & Support
+
 + [🚧 Troubleshooting & FAQ](https://github.com/Nycto9648/PacksIndex/wiki/Troubleshooting-&-FAQ)
+
 ### Credits:
 [Nycto](https://github.com/Nycto9648) - Lead Author - [Buy me a coffee!](https://buymeacoffee.com/nyctottv) <br>
 [Park](https://github.com/alexander-prk) - Reviewer
