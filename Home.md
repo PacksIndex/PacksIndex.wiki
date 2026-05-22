@@ -8,6 +8,13 @@ The Packs Index is a comprehensive wiki covering all aspects of Minecraft resour
 
 + [🚧 Creating Your First Pack](https://github.com/Nycto9648/PacksIndex/wiki/Creating-Your-First-Pack)
 + [🚧 MCMeta Files](https://github.com/Nycto9648/PacksIndex/wiki/MCMeta-Files)
+
+## Asset Types
+
++ ⭕ Items
++ ⭕ Blocks
++ ⭕ Armor
++ ⭕ Skins
 + [⭕ Language](https://github.com/Nycto9648/PacksIndex/wiki/Language)
 + [⭕ Fonts](https://github.com/Nycto9648/PacksIndex/wiki/Fonts)
 + [⭕ Unicodes/Glyphs](https://github.com/Nycto9648/PacksIndex/wiki/Unicodes)
@@ -19,12 +26,6 @@ The Packs Index is a comprehensive wiki covering all aspects of Minecraft resour
 + [🚧 Item Components](https://github.com/Nycto9648/PacksIndex/wiki/Item-Components)
 + [⭕ Block States](https://github.com/Nycto9648/PacksIndex/wiki/Block-States)
 
-## Asset Types
-
-+ ⭕ Items
-+ ⭕ Blocks
-+ ⭕ Armor
-+ ⭕ Skins
 
 ## Audio & Visual Systems
 
