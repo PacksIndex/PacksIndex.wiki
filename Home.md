@@ -12,10 +12,10 @@ The Packs Index is a comprehensive wiki covering all aspects of Minecraft resour
 
 ## Visual Content
 
-+ ⭕ Items
-+ ⭕ Blocks
-+ ⭕ Armor
-+ ⭕ Skins
++ [⭕ Items](https://github.com/Nycto9648/PacksIndex/wiki/Items)
++ [⭕ Blocks](https://github.com/Nycto9648/PacksIndex/wiki/Blocks)
++ [⭕ Armor](https://github.com/Nycto9648/PacksIndex/wiki/Armor)
++ [⭕ Skins](https://github.com/Nycto9648/PacksIndex/wiki/Skins)
 + [🚧 GUIs](https://github.com/Nycto9648/PacksIndex/wiki/GUIs)
 
 ## Text Rendering
