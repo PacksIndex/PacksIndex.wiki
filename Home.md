@@ -3,14 +3,12 @@
 ### Description:
 The Packs Index is a comprehensive wiki covering all aspects of Minecraft resource packs. It provides detailed explanations, examples, and guidance for both beginners and experienced pack creators.
 
----
 
 ## Getting Started
 
 + [🚧 Creating Your First Pack](https://github.com/Nycto9648/PacksIndex/wiki/Creating-Your-First-Pack)
 + [🚧 MCMeta Files](https://github.com/Nycto9648/PacksIndex/wiki/MCMeta-Files)
 
----
 
 ## Asset Types (Visual Content)
 
@@ -22,7 +20,6 @@ The Packs Index is a comprehensive wiki covering all aspects of Minecraft resour
 + [⭕ Fonts](https://github.com/Nycto9648/PacksIndex/wiki/Fonts)
 + [⭕ Unicodes/Glyphs](https://github.com/Nycto9648/PacksIndex/wiki/Unicodes)
 
----
 
 ## Core Resource Pack Systems
 
@@ -31,7 +28,6 @@ The Packs Index is a comprehensive wiki covering all aspects of Minecraft resour
 + [🚧 Item Components](https://github.com/Nycto9648/PacksIndex/wiki/Item-Components)
 + [⭕ Block States](https://github.com/Nycto9648/PacksIndex/wiki/Block-States)
 
----
 
 ## Audio & Visual Systems
 
@@ -41,31 +37,26 @@ The Packs Index is a comprehensive wiki covering all aspects of Minecraft resour
 + [🚧 Sounds](https://github.com/Nycto9648/PacksIndex/wiki/Sounds)
 + [⭕ Shaders](https://github.com/Nycto9648/PacksIndex/wiki/Shaders)
 
----
 
 ## Compatibility & Maintenance
 
 + [⭕ Version Overlays](https://github.com/Nycto9648/PacksIndex/wiki/Version-Overlays)
 
----
 
 ## Help & Support
 
 + [🚧 Troubleshooting & FAQ](https://github.com/Nycto9648/PacksIndex/wiki/Troubleshooting-&-FAQ)
 
----
 
 ## Credits:
 [Nycto](https://github.com/Nycto9648) - Lead Author - [Buy me a coffee!](https://buymeacoffee.com/nyctottv)  
 [Park](https://github.com/alexander-prk) - Reviewer
 
----
 
 ## Sources:
 [The Minecraft Wiki](https://share.google/lypvyRk4z6vQOHfl8) - The Minecraft Community  
 [Shaders Documentation](https://docs.google.com/document/d/1eS--GVsi2OY1n6HPhCDMCyrc5VHPLSS4iOpSz018IrM/edit?tab=t.doodm6cdmo1y#heading=h.pj60z6fg02ap) - ShrimpSnail
 
----
 
 The Packs Index - Java Edition Documentation  
 The Packs Index - Bedrock Documentation
